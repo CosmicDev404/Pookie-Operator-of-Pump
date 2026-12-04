@@ -24,7 +24,7 @@ I placed all the parts I need to build the circuit in EasyEDA. These include the
 
 
 ## Notes:
----
+
 I have just thought of the components I will need and added them in EasyEDA schematic software. Circuit design in not finalised yet, though I have basic structure in my mind:
 
 ### Circuit Structure:
