@@ -3,7 +3,7 @@ title: "Pookie Operator of Pump "
 github: "https://github.com/CosmicDev404/Pookie-Operator-of-Pump"
 description: "ATtiny85 based automatic water pump controller- for real life rooftop water tank! I am making this because I am too lazy to monitor the pump myself. It also doubles as an alarm, just in case :)"
 created_at: "2026-12-03"
-total_time: "5h"
+total_time: "7h 30m"
 ---
 
 # December 4, 2026: Started designing the schematic.
@@ -24,7 +24,7 @@ I placed all the parts I need to build the circuit in EasyEDA. These include the
 
 
 ## Notes:
----
+
 I have just thought of the components I will need and added them in EasyEDA schematic software. Circuit design in not finalised yet, though I have basic structure in my mind:
 
 ### Circuit Structure:
@@ -98,4 +98,27 @@ These add up to 7 wire inputs. For obvious reasons (thick wire and unknown lengt
 ![](https://fabricate.hackclub-assets.com/aae8fd508d202ee42aa90f6b30a930a2162dce24c4fa1a52080bd89e39982745/image-jpeg/1000294997.jpg)
 ![](https://fabricate.hackclub-assets.com/ee029ce1a31977eb63f82f6b968748624624f691b08f03a95bfe20da5b601ed6/image-jpeg/1000294999.jpg)
 
-**Total time spent: 1h**
+**Total time spent: 30m**
+
+# December 5, 2026 (entry 2): Created Schematic and PCB design for Controller Circuit
+<!-- fabricate:entry 4763 -->
+
+As I had collected all the parts needed to create the controller circuit, I mapped them to EasyEDA for creating schematic and PCB. Components used in schematic:
+- **ATtiny85**- the brain 
+- **7CH screw terminals**- for power, signal and probe wire connection
+- **0.1uF capacitor**- to absorb noise 
+- **1000uF capacitor**- to absorb sudden power spikes
+
+I initially also added an IN4007 diode, then exported all the PCB files, but when I was rechecking, I realised it will just prevent the relay from working as intended! So I had to go back, redesign and schematic and PCB to remove the diode. This introduced some DRC errors in EasyEDA! So I had to design traced again. Although this made circuit a bit simpler, but took solid 30 mins to correct this mistake. 
+
+---
+
+I have also made a copper ground plate in my PCB. Although it was not at all required ig, cuz all the components are tiny and nothing needs huge power, and ATtiny will be in the water tank, so ig not electric noise, but still, followed the textbook here.
+
+![](https://fabricate.hackclub-assets.com/b1d866c828977a83054722c41bb8995c573a92b7554ae6d336579112361f7c55/image-png/Screenshot%202026-12-05%20194349.png)
+![](https://fabricate.hackclub-assets.com/be96ae5f31f1fc9c265633efde61c149d153d646353336e32d75988a8e897472/image-png/Screenshot%202026-12-05%20194402.png)
+![](https://fabricate.hackclub-assets.com/0264a936abf19b25abf75aca8848e8668e8e070edd3ce80ced06ce6648acb861/image-png/Screenshot%202026-12-05%20195421.png)
+![](https://fabricate.hackclub-assets.com/3fd5fad3c05c4f81a4473299c9d89365f0f18e677b91baa8fc8ba16465501873/image-png/Screenshot%202026-12-05%20195446.png)
+![](https://fabricate.hackclub-assets.com/45e07ce26c541992fb38a0080f93ea41d3d9577e677500cc32a2137de58ebeb4/image-png/Screenshot%202026-12-05%20201318.png)
+
+**Total time spent: 3h**
