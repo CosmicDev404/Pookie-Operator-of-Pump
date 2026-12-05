@@ -109,7 +109,7 @@ As I had collected all the parts needed to create the controller circuit, I mapp
 - **0.1uF capacitor**- to absorb noise 
 - **1000uF capacitor**- to absorb sudden power spikes
 
-I initially also added an IN4007 diode, then exported all the PCB files, but when I was rechecking, I realised it will just prevent the relay from working as intended! So I had to go back, redesign and schematic and PCB to remove the diode. This introduced some DRC errors in EasyEDA! So I had to design traced again. Although this made circuit a bit simpler, but took solid 30 mins to correct this mistake. 
+I initially also added an IN4007 diode, then exported all the PCB files, but when I was rechecking, I realised it will just prevent the relay from working as intended! So I had to go back, redesign and schematic and PCB to remove the diode. This introduced some DRC errors in EasyEDA! So I had to design the traces again. Although this made circuit a bit simpler, but took solid 30 mins to correct.
 
 ---
 
