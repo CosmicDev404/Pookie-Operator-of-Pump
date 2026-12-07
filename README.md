@@ -11,7 +11,7 @@ ATtiny85 based automatic rooftop water pump controller system.
 
 ## Repo Navigation 
 
-- ### [Firmware](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Hardware/Firmware)
+- ### [Firmware](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Firmware)
   - Firmware 
 - ### [Hardware](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Hardware)
 <img align=right width=20% alt="Screenshot 2026-12-05 195421" src="https://github.com/user-attachments/assets/231475c3-078d-42a5-b93f-2d2798b9fbd2" />
