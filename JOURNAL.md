@@ -3,7 +3,7 @@ title: "Pookie Operator of Pump "
 github: "https://github.com/CosmicDev404/Pookie-Operator-of-Pump"
 description: "ATtiny85 based automatic water pump controller- for real life rooftop water tank! I am making this because I am too lazy to monitor the pump myself. It also doubles as an alarm, just in case :)"
 created_at: "2026-12-03"
-total_time: "10h 36m"
+total_time: "10h 6m"
 ---
 
 # December 4, 2026: Started designing the schematic.
@@ -59,22 +59,6 @@ Instead of constant DC (_which drives electrolysis_), the ATtiny85 will wake up 
 ![](https://fabricate.hackclub-assets.com/b9664aa7c95471fae00baeaa1c5417d54b7756730c51205751a6ab2a7d5b03bf/image-jpeg/1000294636.jpg)
 
 **Total time spent: 2h**
-
-# December 4, 2026 (entry 3): Created GitHub Repository
-<!-- fabricate:entry 4666 -->
-
-- Created [GitHub repo](https://github.com/CosmicDev404/Pookie-Operator-of-Pump)
-- Added the **system architecture design** in the hardware folder of the project
-- Structured the repo in the following format:
- - **Firmware** folder
- - **Hardware** folder
- - **Media** folder
-
-> I have also added MIT licence for free public use!
-
-![](https://fabricate.hackclub-assets.com/2f14d6cd764300e4819feb6be910edc8956c922692e6c5a0dfe0c53cc296cf76/image-png/Screenshot%202026-12-04%20222202.png)
-
-**Total time spent: 30m**
 
 # December 5, 2026: Extracted 7CH Screw Terminal
 <!-- fabricate:entry 4743 -->
