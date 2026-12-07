@@ -3,7 +3,7 @@ title: "Pookie Operator of Pump "
 github: "https://github.com/CosmicDev404/Pookie-Operator-of-Pump"
 description: "ATtiny85 based automatic water pump controller- for real life rooftop water tank! I am making this because I am too lazy to monitor the pump myself. It also doubles as an alarm, just in case :)"
 created_at: "2026-12-03"
-total_time: "7h 30m"
+total_time: "10h 36m"
 ---
 
 # December 4, 2026: Started designing the schematic.
@@ -120,5 +120,38 @@ I have also made a copper ground plate in my PCB. Although it was not at all req
 ![](https://fabricate.hackclub-assets.com/0264a936abf19b25abf75aca8848e8668e8e070edd3ce80ced06ce6648acb861/image-png/Screenshot%202026-12-05%20195421.png)
 ![](https://fabricate.hackclub-assets.com/3fd5fad3c05c4f81a4473299c9d89365f0f18e677b91baa8fc8ba16465501873/image-png/Screenshot%202026-12-05%20195446.png)
 ![](https://fabricate.hackclub-assets.com/45e07ce26c541992fb38a0080f93ea41d3d9577e677500cc32a2137de58ebeb4/image-png/Screenshot%202026-12-05%20201318.png)
+
+**Total time spent: 3h**
+
+# December 6, 2026: Updated System Architecture Design
+<!-- fabricate:entry 4872 -->
+
+The system architecture design was lacking a flyback diode in the previous design, so I added an IN4007 accross the 24V relay coils. Also, labels of capacitors were not consistent with controller circuit schematic, hence, are updated to avoid label clashes.
+
+![](https://fabricate.hackclub-assets.com/4effe5c486be360340d90ca8690a106717589068ae70d1579d29ae4ebcb8fb94/image-jpeg/1000295283.jpg)
+
+**Total time spent: 6m**
+
+# December 7, 2026: Completed CAD
+<!-- fabricate:entry 5032 -->
+
+I completed the CAD design of the project with the following references:
+- System Architecture Design
+- Schematic of Control Circuit
+
+I have grabbed all the files from GrabCAD. Modelled, clearance and CAD in Onshape.
+
+---
+
+For obvious reasons, I have not modeled every wire and connections. I have added a heatsink for 7805, cuz stepping 24V to 5V generates a lot of heat! I have not designed enclosure for control circuit perfboard for now. 
+> PCB vs Perfboard
+
+Although I have designed PCB as a reference, I will actually be making the control circuit on perfboard. I don't want to spend money unnecessarily, and make the project more complex.
+
+![](https://fabricate.hackclub-assets.com/eb8fb031214f010451c0ca4fa6338b8a20a400190709114726270eaf4e99431a/image-png/Screenshot%202026-12-07%20133131.png)
+![](https://fabricate.hackclub-assets.com/af1d5faaa513ad72db496039e34069cd3524f7b775407b0d3cd4c7d1c210e528/image-png/Screenshot%202026-12-07%20133159.png)
+![](https://fabricate.hackclub-assets.com/9d80382774ebc6a3f8c8c2473e6b12f461f03bd150dc1f52d63837950101483d/image-png/Screenshot%202026-12-07%20140505.png)
+![](https://fabricate.hackclub-assets.com/9cdc0b77ad0394cc36c6c8a0b151346b03d8674acc8fa84074f0d45ae46ccb19/image-png/Screenshot%202026-12-07%20141643.png)
+![](https://fabricate.hackclub-assets.com/ace1819f44bec2ff19b191713120abf0d6fc342c33aec88cad49853679ac4bac/image-png/Screenshot%202026-12-07%20141656.png)
 
 **Total time spent: 3h**
