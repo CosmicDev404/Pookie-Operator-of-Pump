@@ -4,4 +4,5 @@
 
 - PCB fabrication and render files
 - Schematics
-- Components lists
+- Components list
+- CAD render of the system 
