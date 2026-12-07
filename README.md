@@ -2,7 +2,7 @@
 <img align="right" width=50% alt="banner image" src="https://github.com/user-attachments/assets/60b4398b-bae0-409f-8ec1-7193b2c15f5e"/>
 ATtiny85 based automatic rooftop water pump controller system.
 
-- Integrates dual power stage isolation with 5V and 25V relays
+- Integrates dual power stage isolation with 5V and 24V relays
 - Minimal wire run across different system zones
 - Simple ATtiny85 based controller circuit
 - Minimalistic architecture and easy installation for home water pump
@@ -12,16 +12,22 @@ ATtiny85 based automatic rooftop water pump controller system.
 ## Repo Navigation 
 
 - ### [Firmware](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Firmware)
-  - Firmware 
-- ### [Hardware](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Hardware)
-<img align=right width=20% alt="Screenshot 2026-12-05 195421" src="https://github.com/user-attachments/assets/231475c3-078d-42a5-b93f-2d2798b9fbd2" />
+  - Firmware <img align=right width=20% alt="Screenshot 2026-12-05 195421" src="https://github.com/user-attachments/assets/231475c3-078d-42a5-b93f-2d2798b9fbd2" />
+- ### [Hardware](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Hardware) 
 
   - PCB Gerber Files
-  - Controller Circuit Schamatics
+  - Controller Circuit Schamatics <img width=20% align=right alt="Screenshot 2026-12-07 133159" src="https://github.com/user-attachments/assets/bce1d348-a5fc-46e2-a4f4-72f85c57c57f" />
   - POP CAD Files
   - System Architecture Design
   - BOM
+
+
 - ### [Media](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Media)
-<img width=20% align=right alt="Screenshot 2026-12-07 133159" src="https://github.com/user-attachments/assets/bce1d348-a5fc-46e2-a4f4-72f85c57c57f" />
 
   - Pictures and Other Media Content
+
+## Features
+
+- Minimal probe test cycle and alternate current direction to prevent electrolytic corrosion
+- Proper hysteresis control
+- Dual relay cascading actuator management
