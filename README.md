@@ -13,4 +13,8 @@ ATtiny85 based automatic rooftop water pump controller system.
 
 - ### Firmware
 - ### Hardware
+  - PCB Gerber Files
+  - Controller Circuit Schamatics
+  - POP CAD files
+  - System Architecture Design
 - ### Media
