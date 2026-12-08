@@ -3,7 +3,7 @@ title: "Pookie Operator of Pump "
 github: "https://github.com/CosmicDev404/Pookie-Operator-of-Pump"
 description: "ATtiny85 based automatic water pump controller- for real life rooftop water tank! I am making this because I am too lazy to monitor the pump myself. It also doubles as an alarm, just in case :)"
 created_at: "2026-12-03"
-total_time: "10h 6m"
+total_time: "10h 12m"
 ---
 
 # December 4, 2026: Started designing the schematic.
@@ -38,7 +38,7 @@ This setup ensures AC isolation and proper power distribution.
 
 **Total time spent: 1h 30m**
 
-# December 4, 2026 (entry 2): Created Interconnected Schematic Diagram
+# December 4, 2026 (entry 2): Created System Architecture Design
 <!-- fabricate:entry 4623 -->
 
 Designed the overall system interconnection and mapped out how all the modules and components will connect. Basically, I segregated the controller circuit (_the brain and sensors part_) from the actuator and power circuit (_the muscle and power part_): 
@@ -139,3 +139,12 @@ Although I have designed PCB as a reference, I will actually be making the contr
 ![](https://fabricate.hackclub-assets.com/ace1819f44bec2ff19b191713120abf0d6fc342c33aec88cad49853679ac4bac/image-png/Screenshot%202026-12-07%20141656.png)
 
 **Total time spent: 3h**
+
+# December 8, 2026: Updated System Architecture Design (again)
+<!-- fabricate:entry 5171 -->
+
+Added C5 Capacitor of 0.1uF capacitance near the 24V input side of 7805 for noise reduction. I forgot to add it in the first draft, but it would be very nice to have it there. This finally makes the system architecture design fully compliable with BOM and CAD files
+
+![](https://fabricate.hackclub-assets.com/a0a4f6887ebff9c9693c5c876eecc384455a4b4aaeb542b078433100a5ff738d/image-jpeg/1000296002.jpg)
+
+**Total time spent: 6m**
