@@ -3,7 +3,7 @@ title: "Pookie Operator of Pump "
 github: "https://github.com/CosmicDev404/Pookie-Operator-of-Pump"
 description: "ATtiny85 based automatic water pump controller- for real life rooftop water tank! I am making this because I am too lazy to monitor the pump myself. It also doubles as an alarm, just in case :)"
 created_at: "2026-12-03"
-total_time: "10h 12m"
+total_time: "11h 48m"
 ---
 
 # December 4, 2026: Started designing the schematic.
@@ -148,3 +148,20 @@ Added C5 Capacitor of 0.1uF capacitance near the 24V input side of 7805 for nois
 ![](https://fabricate.hackclub-assets.com/a0a4f6887ebff9c9693c5c876eecc384455a4b4aaeb542b078433100a5ff738d/image-jpeg/1000296002.jpg)
 
 **Total time spent: 6m**
+
+# December 9, 2026: Coded the first draft of the Firmware
+<!-- fabricate:entry 5594 -->
+
+I created the first draft of the firmware. This version has hysteresis control logic, alternating pin reading, pin definitions and other core functions. Let's call it Firmware V1! But currently, it sits unpolished and needs the following additions: 
+- Analog reading of the probes instead of digital reading 
+- Memory optimization for ATttiny85
+- Noise isolation
+- Other polishing and edge case consideration
+
+---
+VS Code shows syntax errors cuz I'm coding in Arduino IDE functions. Coding in VS Code to track time via Hackatime.
+
+![](https://fabricate.hackclub-assets.com/d026ca8dbb8a18c386cc015fe7fa66c2f899378dfe25762180d4f0b338459c70/image-png/501b0ac6-4c52-4f0d-bc67-6882fe968427-1_all_37516.png)
+![](https://fabricate.hackclub-assets.com/196d205e248d64054b60b797fa6164e76f986599f742cb948fed3a429e138df5/image-png/501b0ac6-4c52-4f0d-bc67-6882fe968427-1_all_37515.png)
+
+**Total time spent: 1h 36m**
