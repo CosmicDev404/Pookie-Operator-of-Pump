@@ -3,7 +3,7 @@ title: "Pookie Operator of Pump "
 github: "https://github.com/CosmicDev404/Pookie-Operator-of-Pump"
 description: "ATtiny85 based automatic water pump controller- for real life rooftop water tank! I am making this because I am too lazy to monitor the pump myself. It also doubles as an alarm, just in case :)"
 created_at: "2026-12-03"
-total_time: "11h 48m"
+total_time: "12h 48m"
 ---
 
 # December 4, 2026: Started designing the schematic.
@@ -165,3 +165,21 @@ VS Code shows syntax errors cuz I'm coding in Arduino IDE functions. Coding in V
 ![](https://fabricate.hackclub-assets.com/196d205e248d64054b60b797fa6164e76f986599f742cb948fed3a429e138df5/image-png/501b0ac6-4c52-4f0d-bc67-6882fe968427-1_all_37515.png)
 
 **Total time spent: 1h 36m**
+
+# December 10, 2026: Completed the Coding!
+<!-- fabricate:entry 5737 -->
+
+Implemented all the features, like: 
+- 10 sec sensing cycles (ATtiny85 rests in between the cycles)
+- Alternating polarity probing for minimal electrolysis damage
+- Input pullup for noise resistance
+- Wet bias logic to prevent water spillage
+- Memory efficient code design for ATtiny85
+With that set, I also finally compiled the code in Arduino IDE.
+---
+Note: 31 mins tracked by Hackatime are for VS Code polishing only. However, that code wasn't compiling in Arduino IDE, so I had to spend another 30 mins or so to get it to compile (basically some spelling mistakes and sytax errors).
+
+![](https://fabricate.hackclub-assets.com/c7e3c57f9e49a7e54dde42a63156521bfedcc0fc0ec9dd6f18921e0f934c692c/image-png/Screenshot%202026-12-10%20151422.png)
+![](https://fabricate.hackclub-assets.com/626f418e460ba15edeebfe52d86a334baa5a621bc8fc03b3d7bcb43e6b18c0bf/image-png/Screenshot%202026-12-10%20173004.png)
+
+**Total time spent: 1h**
