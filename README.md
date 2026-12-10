@@ -28,6 +28,15 @@ ATtiny85 based automatic rooftop water pump controller system.
 
 ## Features
 
+### Architecture
 - Minimal probe test cycle and alternate current direction to prevent electrolytic corrosion
 - Proper hysteresis control
 - Dual relay cascading actuator management
+
+### Code
+
+- 10 sec sensing cycles (ATtiny85 rests in between the cycles)
+- Alternating polarity probing for minimal electrolysis damage
+- Input pullup for noise resistance
+- Wet bias logic to prevent water spillage
+- Memory efficient code design for ATtiny85
