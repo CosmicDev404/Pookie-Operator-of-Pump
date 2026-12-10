@@ -20,7 +20,6 @@ ATtiny85 based automatic rooftop water pump controller system.
   - Controller Circuit Schamatics <img width=20% align=right alt="Screenshot 2026-12-07 133159" src="https://github.com/user-attachments/assets/bce1d348-a5fc-46e2-a4f4-72f85c57c57f" />
   - POP CAD Files
   - System Architecture Design
-  - BOM
 
 
 - ### [Media](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Media)
