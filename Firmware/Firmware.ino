@@ -42,14 +42,8 @@ void setupPins() {
 }
 
 void goToSleep(uint8_t wdt_prescaler) { //makes atttiny go to deep sleep
-    pinMode(l1, OUTPUT);
-    digitalWrite(l1, LOW);
-    pinMode(l2, OUTPUT);
-    digitalWrite(l2, LOW);
-    pinMode(h1, OUTPUT);
-    digitalWrite(h1, LOW);
-    pinMode(h2, OUTPUT);
-    digitalWrite(h2, LOW);
+
+    setupPins();
 
     cli();
     wdt_reset();
@@ -102,7 +96,7 @@ void chklvl_once(bool probe) {
     // Allow electrical settling
     delayMicroseconds(100);
 
-    sat_state = digitalRead(sense);
+    sat_state = !digitalRead(sense);
 
     setupPins();
 }
@@ -115,7 +109,7 @@ void chcklvl(bool probe) { //be sure if the probe is dry (wet bias)
         delayMicroseconds(2500); //here, blocking delay is fine. 2.5x4 = 10ms, which is exactly half of Indian AC mains cycle (50Hz)
         if (sat_state) { bias++; }
     }
-    sat_state = (bias >= 4);
+    sat_state = (bias >= 2);
 }
 
 void hystersis() {
@@ -148,8 +142,8 @@ void reading_cycle() {
 
 void setup() {
     setupPins();
-    pinMode(sig, OUTPUT);
     digitalWrite(sig, HIGH);
+    pinMode(sig, OUTPUT);
     ADCSRA &= ~(1 << ADEN); //analog read not needed
 }
 
