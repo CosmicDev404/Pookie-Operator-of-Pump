@@ -115,7 +115,7 @@ void chcklvl(bool probe) { //be sure if the probe is dry (wet bias)
         delayMicroseconds(2500); //here, blocking delay is fine. 2.5x4 = 10ms, which is exactly half of Indian AC mains cycle (50Hz)
         if (sat_state) { bias++; }
     }
-    sat_state = !(bias >= 4);
+    sat_state = (bias >= 4);
 }
 
 void hystersis() {
