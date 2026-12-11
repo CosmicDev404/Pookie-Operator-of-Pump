@@ -3,7 +3,7 @@ title: "Pookie Operator of Pump "
 github: "https://github.com/CosmicDev404/Pookie-Operator-of-Pump"
 description: "ATtiny85 based automatic water pump controller- for real life rooftop water tank! I am making this because I am too lazy to monitor the pump myself. It also doubles as an alarm, just in case :)"
 created_at: "2026-12-03"
-total_time: "12h 48m"
+total_time: "12h 54m"
 ---
 
 # December 4, 2026: Started designing the schematic.
@@ -183,3 +183,18 @@ Note: 31 mins tracked by Hackatime are for VS Code polishing only. However, that
 ![](https://fabricate.hackclub-assets.com/626f418e460ba15edeebfe52d86a334baa5a621bc8fc03b3d7bcb43e6b18c0bf/image-png/Screenshot%202026-12-10%20173004.png)
 
 **Total time spent: 1h**
+
+# December 11, 2026: Fixed Logic State
+<!-- fabricate:entry 5938 -->
+
+There was one line in the code where the condition to finalise the boolean value of sat_state was
+
+`sat_state = !(bias >= 4);`
+
+which is wrong for the active low relay, hence, I changed it to 
+
+`sat_state = (bias >= 4);`
+
+![](https://fabricate.hackclub-assets.com/932f08d87d4307f1337937c95bedde68e82295679cb74ab88a50aca9c7b9c843/image-png/Screenshot%202026-12-11%20233530.png)
+
+**Total time spent: 6m**
