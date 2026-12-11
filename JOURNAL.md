@@ -3,7 +3,7 @@ title: "Pookie Operator of Pump "
 github: "https://github.com/CosmicDev404/Pookie-Operator-of-Pump"
 description: "ATtiny85 based automatic water pump controller- for real life rooftop water tank! I am making this because I am too lazy to monitor the pump myself. It also doubles as an alarm, just in case :)"
 created_at: "2026-12-03"
-total_time: "12h 54m"
+total_time: "13h 24m"
 ---
 
 # December 4, 2026: Started designing the schematic.
@@ -198,3 +198,25 @@ which is wrong for the active low relay, hence, I changed it to
 ![](https://fabricate.hackclub-assets.com/932f08d87d4307f1337937c95bedde68e82295679cb74ab88a50aca9c7b9c843/image-png/Screenshot%202026-12-11%20233530.png)
 
 **Total time spent: 6m**
+
+# December 12, 2026: Tested Controller Circuit on Wokwi
+<!-- fabricate:entry 5943 -->
+
+I put the code and the circuit on a test in Wokwi simulator. But it didn't run as expected. I mean hysteresis logic was not right, and it was not latching. So I fixed the code in the following ways:
+
+- Inverted wet and dry state logic for probes
+- Inverted the logic condition and set it to `sat_state = (bias >= 2);` which is essentially the same bias condition, just inverted.
+
+---
+
+However, the relay was showing completely opposite behaviour, so I inverted the signal input conditions in `reading_cycle()` function. But I think it's Wokwi's relay peculiar behaviour, and docs are also unclear regarding this, hence, this change is not carried in the original code.
+
+--- 
+
+I tested complete hysteresis cycle, from dry, to half, to full. And error state too (where upper probe is wet and lower is dry), which must turn the relay off. Everything went well, just I am skeptical about the relay signal logic, so I'll test irl too. Also, I have modeled the probes in the sim using slide switches, the higher probe being placed higher on the grid.
+
+> [Wokwi sim](https://wokwi.com/projects/483137191496304641)
+
+![](https://fabricate.hackclub-assets.com/f924d2bc9ae5cc179b840d8a742e19e49a1557adf8de7571f5d81f6a96ec6ba9/video-mp4/Screen%20Recording%202026-12-12%20001018.mp4)
+
+**Total time spent: 30m**
