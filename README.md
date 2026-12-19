@@ -49,7 +49,7 @@ ATtiny85 based automatic rooftop water pump controller system.
 
    <p align=center> OR </p>
   
-- Assemble the PCB of controller circuit given in [PCB_gerber] folder
+- Assemble the PCB of controller circuit given in [PCB_gerber](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Assets/PCB%20files/PCB_gerber) folder
 - Pins `0` and `1` are for `lower probes` & pins `3` and `4` are for `higher probes` (polarity does't matter)
 
 ## BOM
