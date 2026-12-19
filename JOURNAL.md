@@ -3,7 +3,7 @@ title: "Pookie Operator of Pump "
 github: "https://github.com/CosmicDev404/Pookie-Operator-of-Pump"
 description: "ATtiny85 based automatic water pump controller- for real life rooftop water tank! I am making this because I am too lazy to monitor the pump myself. It also doubles as an alarm, just in case :)"
 created_at: "2026-12-03"
-total_time: "13h 24m"
+total_time: "13h 42m"
 ---
 
 # December 4, 2026: Started designing the schematic.
@@ -220,3 +220,16 @@ I tested complete hysteresis cycle, from dry, to half, to full. And error state 
 ![](https://fabricate.hackclub-assets.com/f924d2bc9ae5cc179b840d8a742e19e49a1557adf8de7571f5d81f6a96ec6ba9/video-mp4/Screen%20Recording%202026-12-12%20001018.mp4)
 
 **Total time spent: 30m**
+
+# December 19, 2026: Worked on Suggestions
+<!-- fabricate:entry 6937 -->
+
+I updated the GitHub repository according to the suggested changes. Added all the folders with correct names and assembly instructions and BOM in main project README.md. 
+
+---
+
+However, all the media like pictures and videos are arranged in /Media of the repo, along with added folders to manage the contents.
+
+![](https://fabricate.hackclub-assets.com/1ead01a9ed80946d6541b012507e690b7c8d5bef6c327e9d37ea99c6bb28e1fb/image-png/Screenshot%202026-12-19%20231640.png)
+
+**Total time spent: 18m**
