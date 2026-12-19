@@ -1,5 +1,6 @@
 # Pookie-Operator-of-Pump
-<img align="right" width=50% alt="banner image" src="https://github.com/user-attachments/assets/60b4398b-bae0-409f-8ec1-7193b2c15f5e"/>
+<img align=right width=50% alt="3D circuit" src="https://github.com/user-attachments/assets/14215710-8c40-40f6-aa8f-e1c9788bd1f4" />
+
 ATtiny85 based automatic rooftop water pump controller system.
 
 - Integrates dual power stage isolation with 5V and 24V relays
