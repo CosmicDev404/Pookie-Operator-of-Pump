@@ -12,16 +12,14 @@ ATtiny85 based automatic rooftop water pump controller system.
 
 ## Repo Navigation 
 
+- [Assets](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Assets)
+
+  - CAD Files
+  - PCB Gerber Files
+  - Schematics <img width=20% align=right alt="Screenshot 2026-12-07 133159" src="https://github.com/user-attachments/assets/bce1d348-a5fc-46e2-a4f4-72f85c57c57f" />
+
 - ### [Firmware](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Firmware)
   - Firmware <img align=right width=20% alt="Screenshot 2026-12-05 195421" src="https://github.com/user-attachments/assets/231475c3-078d-42a5-b93f-2d2798b9fbd2" />
-
-- [Hardware](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Hardware)
-
-  - PCB Gerber Files
-  - Controller Circuit Schamatics <img width=20% align=right alt="Screenshot 2026-12-07 133159" src="https://github.com/user-attachments/assets/bce1d348-a5fc-46e2-a4f4-72f85c57c57f" />
-  - POP CAD Files
-  - System Architecture Design
-
 
 - ### [Media](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/tree/main/Media)
 
@@ -44,14 +42,15 @@ ATtiny85 based automatic rooftop water pump controller system.
 
 ## Assembly
 
-- Use the BOM.csv file to order or arrange the parts for the build
-- Refer System Architecture Design to get an idea how the modules and different components will be laid and assembled
-- Flash Firmware.ino in the ATtiny85
-- Assemble the controller circuit onto a perfboard while referring ControllerCircuitSchematic.pdf or  ControllerCircuitSchematic.svg
+- Use the [BOM.csv] file to order or arrange the parts for the build
+- Refer [System Architecture Design] to get an idea how the modules and different components will be laid and assembled
+- Flash [Firmware.ino] in the ATtiny85
+- Assemble the controller circuit onto a perfboard while referring [ControllerCircuitSchematic.pdf] or  [ControllerCircuitSchematic.svg]
 
    <p align=center> OR </p>
   
-- Assemble the PCB of controller circuit given in PCB_gerber folder
+- Assemble the PCB of controller circuit given in [PCB_gerber] folder
+- Pins `0` and `1` are for `lower probes` & pins `3` and `4` are for `higher probes` (polarity does't matter)
 
 ## BOM
 
