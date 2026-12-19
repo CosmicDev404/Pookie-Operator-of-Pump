@@ -42,10 +42,10 @@ ATtiny85 based automatic rooftop water pump controller system.
 
 ## Assembly
 
-- Use the [BOM.csv] file to order or arrange the parts for the build
-- Refer [System Architecture Design] to get an idea how the modules and different components will be laid and assembled
-- Flash [Firmware.ino] in the ATtiny85
-- Assemble the controller circuit onto a perfboard while referring [ControllerCircuitSchematic.pdf] or  [ControllerCircuitSchematic.svg]
+- Use the [BOM.csv](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/blob/main/BOM.csv) file to order or arrange the parts for the build
+- Refer [System Architecture Design](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/blob/main/Assets/Schematics/System_Architecture_Design.jpg) to get an idea how the modules and different components will be laid and assembled
+- Flash [Firmware.ino](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/blob/main/Firmware/Firmware.ino) in the ATtiny85
+- Assemble the controller circuit onto a perfboard while referring [ControllerCircuitSchematic.pdf](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/blob/main/Assets/Schematics/ControllerCircuitSchematic.pdf) or  [ControllerCircuitSchematic.svg](https://github.com/CosmicDev404/Pookie-Operator-of-Pump/blob/main/Assets/PCB%20files/ControllerCircuitSchematic.svg)
 
    <p align=center> OR </p>
   
