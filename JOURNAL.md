@@ -3,7 +3,7 @@ title: "Pookie Operator of Pump "
 github: "https://github.com/CosmicDev404/Pookie-Operator-of-Pump"
 description: "ATtiny85 based automatic water pump controller- for real life rooftop water tank! I am making this because I am too lazy to monitor the pump myself. It also doubles as an alarm, just in case :)"
 created_at: "2026-12-03"
-total_time: "13h 42m"
+total_time: "14h 42m"
 ---
 
 # December 4, 2026: Started designing the schematic.
@@ -233,3 +233,24 @@ However, all the media like pictures and videos are arranged in /Media of the re
 ![](https://fabricate.hackclub-assets.com/1ead01a9ed80946d6541b012507e690b7c8d5bef6c327e9d37ea99c6bb28e1fb/image-png/Screenshot%202026-12-19%20231640.png)
 
 **Total time spent: 18m**
+
+# December 23, 2026: Conducted The Real Life Controller Circuit Test
+<!-- fabricate:entry 7507 -->
+
+So I flashed the code into my ATtiny85 with Arduino Pro Mini as ISP. But due to weak connections on breadboard, Arduino IDE was not able to detect ATtiny85. Hence, I had to skip the breadboard and just wired the jumpers directly from Pro Mini to ATtiny85 pins.
+
+---
+
+After the code flashed successfully, I assembled the circuit, ensuring a secured architecture. Then I made temporary probes from kitchen spoons and used real tap water to test the conductivity of probes. The relay also behaved as it should, according to the code. I even tested the edge cases & everything else worked as expected.
+
+![](https://fabricate.hackclub-assets.com/9869ff241ca650f343faaf1b70c9bb70fc7aedd78d654baaf38f1f1fdfda2e73/image-jpeg/9.jpeg)
+![](https://fabricate.hackclub-assets.com/339fc0f14ac6b65450d936905c6348b59acede16da48c428e01b4a5e071e2e31/image-jpeg/8.jpeg)
+![](https://fabricate.hackclub-assets.com/bfbc9a40ba128f6fabcab7b8b054a72bc935874ecb1ef7c4645cca215b182a19/image-jpeg/7.jpeg)
+![](https://fabricate.hackclub-assets.com/1b9bf476ca9396d95b90e76a2265d11048f42193c53f282d8421474688b3cb0a/image-jpeg/6.jpeg)
+![](https://fabricate.hackclub-assets.com/4be5bd4cd71a76626f63969cd657004aeb93bc125f8dad23272ba0c34ea7c0ab/image-jpeg/5.jpeg)
+![](https://fabricate.hackclub-assets.com/ed193521cf35fc1228ad37dbc4d36df1742c4f09d52644036d38c35756042bbf/image-jpeg/4.jpeg)
+![](https://fabricate.hackclub-assets.com/7ae592b8d6dc990a8faf622f574bceae61ec904926869831de5de38de94ee724/image-jpeg/3.jpeg)
+![](https://fabricate.hackclub-assets.com/3c8933b5aa34c0440f213ef75f624108b21f68e2a309ef44fa50c4f30c1beb6a/image-jpeg/2.jpeg)
+![](https://fabricate.hackclub-assets.com/167c9c386aba85b2b9e8a1ee554e51825e7cd98519b9af92a2ac77ab119dd592/image-jpeg/1.jpeg)
+
+**Total time spent: 1h**
